@@ -1,6 +1,6 @@
 🌿 Detecting Plant Leaf Diseases Using Deep Learning
 
-🚀 A Deep Learning–powered system for automated crop disease identification using Convolutional Neural Networks (CNNs)
+🚀 A Deep Learning–powered system for automated crop disease identification using Convolutional Neural Networks (CNNs) 
 
 
 📌 Project Overview
